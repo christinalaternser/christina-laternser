@@ -619,14 +619,128 @@
       .pub-entry { grid-template-columns: 1fr; gap: 0.25rem; }
       .pub-year { min-width: 0; }
     }
+
+    /* RESEARCH PROGRAM UPDATE */
+    #hero .hero-title {
+      color: var(--gold-lt);
+      font-size: clamp(1.45rem, 2.5vw, 2rem);
+      line-height: 1.4;
+      max-width: 790px;
+      margin: 0 0 1.3rem;
+      font-weight: 400;
+    }
+    #hero .hero-inst { font-size: 0.9rem; color: rgba(255,255,255,0.78); }
+    nav ul { gap: clamp(0.8rem, 2vw, 2rem); }
+    .contribution-card { display: flex; flex-direction: column; }
+    .contribution-card .contribution-meta {
+      color: var(--gold);
+      font-size: 0.73rem;
+      font-weight: 500;
+      margin-bottom: 0.8rem;
+      line-height: 1.4;
+    }
+    .contribution-card h3 { font-size: 1.62rem; }
+    .contribution-card .contribution-implication {
+      border-top: 1px solid var(--border);
+      padding-top: 1rem;
+      color: #3a3a4e;
+    }
+    .research-link {
+      display: inline-block;
+      margin-top: auto;
+      align-self: flex-start;
+      font-size: 0.82rem;
+      color: var(--gold);
+      text-underline-offset: 0.2em;
+      font-weight: 500;
+    }
+    .research-link:hover { color: var(--navy); }
+    .independent-programs { display: grid; gap: 1.5rem; }
+    .independent-programs h4 {
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      font-weight: 500;
+      color: var(--navy);
+      line-height: 1.3;
+      margin-bottom: 0.9rem;
+    }
+    .agenda-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 1.8rem;
+    }
+    .agenda-item { border-top: 1px solid var(--border); padding: 1.15rem 0 0.25rem; }
+    .agenda-item:last-child { grid-column: 1 / -1; }
+    .agenda-item h5 {
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: 1.17rem;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+    .agenda-item p { margin-bottom: 0.85rem; color: #49495d; }
+    .methods-grid { gap: 1.5rem; }
+    .methods-grid .research-card p { margin-bottom: 0; }
+    .methods-note {
+      border-left: 2px solid var(--gold);
+      padding: 0.2rem 0 0.2rem 1.2rem;
+      margin-top: 2rem;
+    }
+    .methods-note h3 {
+      font-family: var(--serif);
+      font-size: 1.3rem;
+      color: var(--navy);
+      font-weight: 500;
+      margin-bottom: 0.3rem;
+    }
+    .methods-note p { font-size: 0.91rem; color: #49495d; }
+    #news .section-label, #contact .section-label { color: var(--gold-lt) !important; }
+    #news .news-body p { color: rgba(255,255,255,0.76); }
+    #news .news-body a { color: var(--gold-lt); text-underline-offset: 0.15em; }
+    #contact p { color: rgba(255,255,255,0.78); }
+    #contact .collaboration-note { max-width: 680px; margin: 1.2rem auto 2rem; font-size: 0.98rem; }
+    #contact .profile-link { color: rgba(255,255,255,0.78); }
+    #contact .footer-line { color: rgba(255,255,255,0.60); }
+    a:focus-visible, button:focus-visible, summary:focus-visible { outline-color: var(--gold); }
+    nav a:focus-visible, nav button:focus-visible, #hero a:focus-visible,
+    #news a:focus-visible, #contact a:focus-visible { outline-color: var(--gold-lt); }
+    @media (max-width: 1060px) {
+      nav { padding: 0.85rem 1.2rem; }
+      nav .brand { font-size: 1rem; white-space: nowrap; }
+      .nav-toggle { display: block; }
+      nav ul {
+        display: none;
+        position: absolute;
+        top: 100%; left: 0; right: 0;
+        flex-direction: column; gap: 0;
+        background: rgba(13,27,53,0.99);
+        border-top: 1px solid rgba(196,150,74,0.2);
+        padding: 0.5rem 1.2rem 1rem;
+      }
+      nav ul.open { display: flex; max-height: calc(100vh - 55px); overflow-y: auto; }
+      nav ul li a { display: block; padding: 0.75rem 0; }
+    }
+    @media (max-width: 780px) {
+      #hero .hero-title { font-size: 1.42rem; }
+      #hero .hero-inst { margin-bottom: 2rem; }
+      .agenda-grid { grid-template-columns: minmax(0, 1fr); }
+      .agenda-item:last-child { grid-column: auto; }
+      .research-card { padding: 1.5rem; }
+      .contribution-card h3 { font-size: 1.45rem; }
+    }
+
 </style>
 <script async="" data-goatcounter="https://christinalaternser.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
-<meta content="Christina Laternser, Ph.D., is a health economist and health services researcher studying maternal and obstetric health systems, healthcare access, and pharmaceutical regulation." name="description"/><meta content="Christina Laternser, Ph.D. | Health Services Researcher &amp; Health Economist" property="og:title"/><meta content="Research on pharmaceutical regulation, maternal health access, health systems, and pediatric cardiovascular outcomes." property="og:description"/><meta content="website" property="og:type"/><meta content="https://christinalaternser.github.io/christina-laternser/" property="og:url"/><meta content="summary" name="twitter:card"/><link href="https://christinalaternser.github.io/christina-laternser/" rel="canonical"/><link href='data:image/svg+xml,&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"&gt;&lt;rect width="100" height="100" rx="12" fill="%230d1b35"/&gt;&lt;text x="50" y="66" font-size="58" text-anchor="middle" fill="%23e0b97a" font-family="Georgia,serif"&gt;CL&lt;/text&gt;&lt;/svg&gt;' rel="icon"/><script type="application/ld+json">{
+<meta content="Christina Laternser, Ph.D., is a health economist and health services researcher studying healthcare service availability, maternal health systems, geographic access, and pharmaceutical regulation." name="description"/><meta content="Christina Laternser, Ph.D. | Health Services Researcher &amp; Health Economist" property="og:title"/><meta content="Christina Laternser, Ph.D., is a health economist and health services researcher studying healthcare service availability, maternal health systems, geographic access, and pharmaceutical regulation." property="og:description"/><meta content="website" property="og:type"/><meta content="https://christinalaternser.github.io/christina-laternser/" property="og:url"/><meta content="summary" name="twitter:card"/>
+<meta name="twitter:title" content="Christina Laternser, Ph.D. | Health Services Researcher &amp; Health Economist"/>
+<meta name="twitter:description" content="Christina Laternser, Ph.D., is a health economist and health services researcher studying healthcare service availability, maternal health systems, geographic access, and pharmaceutical regulation."/><link href="https://christinalaternser.github.io/christina-laternser/" rel="canonical"/><link href='data:image/svg+xml,&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"&gt;&lt;rect width="100" height="100" rx="12" fill="%230d1b35"/&gt;&lt;text x="50" y="66" font-size="58" text-anchor="middle" fill="%23e0b97a" font-family="Georgia,serif"&gt;CL&lt;/text&gt;&lt;/svg&gt;' rel="icon"/><script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Christina Laternser",
   "honorificSuffix": "Ph.D.",
   "jobTitle": "Biostatistician",
+  "description": "Health economist and health services researcher studying the structural and institutional determinants of healthcare availability and access.",
+  "knowsAbout": ["Health economics", "Health services research", "Maternal health systems", "Healthcare access measurement", "Industrial organization", "Pharmaceutical regulation", "Biostatistics"],
   "affiliation": {
     "@type": "Organization",
     "name": "Ann & Robert H. Lurie Children's Hospital of Chicago"
@@ -643,10 +757,13 @@
 <nav aria-label="Primary navigation">
 <a class="brand" href="#hero">Christina Laternser</a>
 <button aria-controls="site-menu" aria-expanded="false" class="nav-toggle" type="button">Menu</button><ul id="site-menu">
-<li><a href="#about">About</a></li><li><a href="#news">News</a></li>
-<li><a href="#research">Research</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contributions">Research</a></li>
+<li><a href="#methods">Methods</a></li>
 <li><a href="#publications">Publications</a></li>
-<li><a href="#service">Service</a></li><li><a href="#contact">Contact</a></li>
+<li><a href="#service">Service</a></li>
+<li><a href="#news">News</a></li>
+<li><a href="#contact">Contact</a></li>
 </ul>
 </nav>
 <!-- HERO -->
@@ -654,10 +771,10 @@
 <div class="hero-content">
 <p class="hero-eyebrow">Health Services Researcher &amp; Health Economist</p>
 <h1 class="hero-name">Christina<br/><em>Laternser,</em> Ph.D.</h1>
-<p class="hero-title">Ann &amp; Robert H. Lurie Children's Hospital of Chicago</p>
-<p class="hero-inst">Biostatistics · Department of Pediatrics</p>
+<p class="hero-title">How can we understand, measure, and improve the availability of essential healthcare services when their provision is constrained by economic, geographic, and institutional conditions?</p>
+<p class="hero-inst">Ann &amp; Robert H. Lurie Children's Hospital of Chicago</p>
 <div class="hero-links">
-<a class="btn btn-gold" href="#publications">View Research</a>
+<a class="btn btn-gold" href="#contributions">View Research</a>
 <a class="btn btn-outline" href="Christina_Laternser_CV.pdf?v=20261222">Download CV</a>
 <a class="btn btn-outline" href="mailto:claternser@luriechildrens.org">Contact</a>
 </div>
@@ -671,9 +788,14 @@
 <section id="about">
 <div class="section-inner">
 <p class="section-label">About</p>
-<h2 class="section-title">Quantitative research on how institutions, regulation, and care systems shape health</h2>
+<h2 class="section-title">The structural and institutional determinants of healthcare access</h2>
 <div class="about-grid">
-<div class="about-text"><p>I am a health services researcher, health economist, and biostatistician at the Ann &amp; Robert H. Lurie Children’s Hospital of Chicago. My independent research program examines structural determinants of reproductive and maternal health access — where obstetric services exist, who is exposed to their absence, and how perinatal system organization shapes disparities.</p><p>I build national county- and hospital-level panels from CMS, AHRF, ACS, and CDC natality data and use panel econometrics, geospatial methods, and health-services measurement to study obstetric service availability, maternity care deserts, provider redundancy, prenatal care, and regionalization. I also collaborate with obstetric and pediatric teams on prenatal diagnosis, transfer, treatment timing, and insurance-based differences in care.</p><p>A parallel independent program examines pharmaceutical regulation and industrial organization, including patent strategy and generic competition under the Hatch-Waxman Act. Across these areas, my work focuses on how institutional design and system architecture shape access and outcomes.</p></div>
+<div class="about-text">
+<p>I am a health economist, health services researcher, and biostatistician at the Ann &amp; Robert H. Lurie Children’s Hospital of Chicago. My independent research examines how institutional arrangements, market organization, and structural constraints shape healthcare service availability and access.</p>
+<p>My primary research program focuses on the organization and sustainability of maternal healthcare systems. I study the conditions that support obstetric service provision, the dynamics of service loss and restoration, and how the choice of measurement framework affects our understanding of population access.</p>
+<p>A parallel independent program examines pharmaceutical industrial organization, asking how regulatory design shapes patent strategy, market protection, and generic competition. Both programs investigate the relationship between institutional structure and observed market behavior.</p>
+<p>I also collaborate with clinical investigators in congenital heart disease and pediatric cardiovascular outcomes research. Across my work, I develop reusable longitudinal data resources and apply econometric, geospatial, and statistical methods to substantive questions.</p>
+</div>
 <div class="about-sidebar">
 <div class="stat-block">
 <div class="stat-num">31</div>
@@ -692,22 +814,26 @@
 </div>
 </div>
 </section>
-<!-- NEWS -->
-<section id="news">
+<!-- RESEARCH CONTRIBUTIONS -->
+<section id="contributions" aria-labelledby="contributions-title">
 <div class="section-inner">
-<p class="section-label" style="color:var(--gold)">News &amp; Upcoming</p>
-<h2 class="section-title">Recent News &amp; Events</h2>
-<div class="news-card" style="margin-bottom:1.5rem"><div class="news-date">December 2026</div><div class="news-body"><span class="news-tag">In press</span><h3>First-author mediation analysis accepted</h3><p>Discharge barriers and insurance-based disparities in length of stay following critical congenital heart surgery: a mediation analysis. <em>Cardiology in the Young</em>.</p></div></div><div class="news-card" style="margin-bottom:1.5rem">
-<div class="news-date">August 28, 2026</div>
-<div class="news-body"><span class="news-tag">Published</span>
-<h3>Published in <em>Health Services Research</em></h3>
-<p><em>“Transition Dynamics of County Obstetric Service Absence: Population Exposure and Status Changes in the United States, 2015–2023”</em> is published in <em>Health Services Research</em>. <a href="https://doi.org/10.1111/1475-6773.70160" rel="noopener noreferrer" target="_blank">Read the article</a>.</p></div></div><div class="news-card" style="margin-bottom:1.5rem"><div class="news-date">July 29, 2026</div><div class="news-body"><span class="news-tag">Published</span><h3>Published in <em>The Milbank Quarterly</em></h3><p><a href="https://doi.org/10.1111/1468-0009.70114" rel="noopener noreferrer" target="_blank">Feasibility Versus Vulnerability in the Geographic Distribution of Obstetric Services</a>.</p></div></div><div class="news-card">
-<div class="news-date">July 20, 2026</div>
-<div class="news-body">
-<span class="news-tag">Invited Talk</span>
-<h3>10th Annual Boston University TPRI IP Day</h3>
-<p>Invited speaker in a two-paper session on Pharmaceutical IP, presenting work currently titled <em>“Regulatory Architecture and the Timing of Orange Book Patent Listings.”</em> The conference program lists the earlier title “Regulatory Design and Strategic Patenting Under the Hatch-Waxman Act.” Technology &amp; Policy Research Initiative, Boston University School of Law.</p>
-</div>
+<p class="section-label">Selected Research Contributions</p>
+<h2 class="section-title" id="contributions-title">Evidence on the organization of obstetric services</h2>
+<div class="research-grid contributions-grid">
+<article class="research-card contribution-card">
+<p class="contribution-meta">The Milbank Quarterly · 2026 · Sole author</p>
+<h3>Distinguishing vulnerability from feasibility</h3>
+<p>In national county-level data for 2015–2023, models incorporating birth volume and physician supply fit the distribution of obstetric services substantially better than models based only on maternal vulnerability. Vulnerability contributed additional information when considered alongside feasibility-related inputs.</p>
+<p class="contribution-implication"><strong>Policy implication:</strong> Identifying communities with high need and identifying the operational conditions that support local service provision are distinct policy tasks.</p>
+<a class="research-link" href="https://doi.org/10.1111/1468-0009.70114" rel="noopener noreferrer" target="_blank">Read the article <span aria-hidden="true">↗</span></a>
+</article>
+<article class="research-card contribution-card">
+<p class="contribution-meta">Health Services Research · 2026 · Sole author</p>
+<h3>Understanding service persistence</h3>
+<p>National county-level data for 2015–2023 show that transitions between obstetric service presence and absence were uncommon. Prior-year absence remained strongly predictive of current absence, even after accounting for birth volume and physician supply.</p>
+<p class="contribution-implication"><strong>Policy implication:</strong> The persistence of service absence makes preventing loss and restoring services after withdrawal different policy problems. County prevalence and population exposure also need not move together.</p>
+<a class="research-link" href="https://doi.org/10.1111/1475-6773.70160" rel="noopener noreferrer" target="_blank">Read the article <span aria-hidden="true">↗</span></a>
+</article>
 </div>
 </div>
 </section>
@@ -716,24 +842,48 @@
 <div class="section-inner">
 <p class="section-label">Research Programs</p>
 <h2 class="section-title">Independent scholarship and collaborative clinical research</h2>
-<p class="research-intro">My independent work examines institutional design in pharmaceutical and maternal-health markets. My clinical collaborations apply rigorous statistical methods to questions in congenital and pediatric cardiovascular care.</p><div class="research-programs"><div class="research-group"><div class="research-group-heading"><h3>Independent Research</h3></div><p class="research-group-note">Research programs that I originate and lead as part of my independent scholarly agenda.</p><div class="research-grid"><div class="research-card">
-<h3>Maternal Health Access &amp; Obstetric Systems</h3>
-<p>I examine the structural determinants of obstetric service availability and geographic access. This work examines structural feasibility, service persistence and withdrawal, local provider redundancy, cross-county alternatives, and population exposure to maternity service absence. Current research extends these measures to capacity planning, policy design, and the allocation of preservation resources.</p>
+<p class="research-intro">My independent work investigates the conditions that govern healthcare markets and service provision. My clinical collaborations address substantive questions in congenital and pediatric cardiovascular care.</p>
+<div class="research-programs">
+<div class="research-group">
+<div class="research-group-heading"><h3>Independent Research</h3></div>
+<p class="research-group-note">Research programs that I originate and lead.</p>
+<div class="independent-programs">
+<article class="research-card primary-program">
+<h4>Maternal Health Systems &amp; Obstetric Service Organization</h4>
+<p>My maternal health research program advances from explaining the distribution of obstetric services to investigating how systems evolve, how access is measured, and how institutional and policy design can respond to structural constraints.</p>
+<div class="agenda-grid">
+<div class="agenda-item">
+<h5>Structural feasibility</h5>
+<p>Which economic, demographic, and workforce conditions are associated with the provision and sustainability of obstetric services?</p>
+</div>
+<div class="agenda-item">
+<h5>Service dynamics</h5>
+<p>How do patterns of service availability evolve, and what distinguishes persistence, withdrawal, and restoration?</p>
+</div>
+<div class="agenda-item">
+<h5>Geographic access &amp; measurement</h5>
+<p>How do local provider structure, cross-county alternatives, and geographic access metrics characterize different service environments? How does access change when a local provider is lost?</p>
+</div>
+<div class="agenda-item">
+<h5>Institutional mechanisms</h5>
+<p>How do demand, workforce, capacity planning, and regulatory rules shape the organization of obstetric services?</p>
+</div>
+<div class="agenda-item">
+<h5>Policy design &amp; resource allocation</h5>
+<p>How can evidence on structural constraints, geographic alternatives, and population exposure inform service preservation, regionalization, and the targeting of limited resources?</p>
+</div>
+</div>
+</article>
+<article class="research-card">
+<h4>Pharmaceutical Industrial Organization</h4>
+<p>I study how regulatory architecture shapes strategic behavior in pharmaceutical markets, including Orange Book patent disclosure, protection regimes, and the timing of generic competition under the Hatch-Waxman Act. This parallel program investigates how institutional rules structure market behavior and how measurement choices affect our interpretation of that behavior.</p>
 <ul class="topic-list">
-<li>Service Availability &amp; Persistence</li><li>Geographic Access &amp; Redundancy</li><li>Population Exposure</li><li>Capacity Planning</li><li>Risk Measurement</li><li>Perinatal Regionalization</li>
+<li>Hatch-Waxman Act</li><li>Generic Entry Timing</li><li>Patent Strategy</li><li>Regulatory Design</li><li>Orange Book</li><li>Protection Regimes</li>
 </ul>
-</div><div class="research-card">
-<h3>Pharmaceutical Industrial Organization</h3>
-<p>I study how regulatory architecture shapes strategic behavior in pharmaceutical markets. My work examines Orange Book patent-listing strategy, protection regimes, and the timing of generic competition under the Hatch-Waxman Act.</p>
-<ul class="topic-list">
-<li>Hatch-Waxman Act</li>
-<li>Generic Entry Timing</li>
-<li>Patent Strategy</li>
-<li>Regulatory Design</li>
-<li>Orange Book</li>
-<li>Protection Regimes</li>
-</ul>
-</div></div></div><div class="research-group"><div class="research-group-heading"><h3>Collaborative Clinical Research</h3></div><p class="research-group-note">Methodological and substantive collaborations within pediatric cardiology and congenital heart disease research.</p><div class="research-grid"><div class="research-card">
+</article>
+</div>
+</div>
+<div class="research-group"><div class="research-group-heading"><h3>Collaborative Clinical Research</h3></div><p class="research-group-note">Methodological and substantive collaborations within pediatric cardiology and congenital heart disease research.</p><div class="research-grid"><div class="research-card">
 <h3>Congenital Heart Disease Outcomes</h3>
 <p>In collaborative work with the Lurie Heart Center, I study disparities in the care of children with congenital heart defects — with a focus on prenatal diagnosis, insurance-based differences in intervention timing, length of stay, and perinatal regionalization for critical CHD.</p>
 <ul class="topic-list">
@@ -756,6 +906,36 @@
 </div></div></div></div>
 </div>
 </section>
+<!-- RESEARCH INFRASTRUCTURE & METHODS -->
+<section id="methods" aria-labelledby="methods-title">
+<div class="section-inner">
+<p class="section-label">Research Infrastructure &amp; Methods</p>
+<h2 class="section-title" id="methods-title">Building data and measurement frameworks</h2>
+<p class="research-intro">I develop reusable research infrastructure to investigate healthcare market structure, service availability, geographic access, and institutional change. Current infrastructure spans four complementary areas.</p>
+<div class="research-grid methods-grid">
+<article class="research-card">
+<h3>National obstetric service infrastructure</h3>
+<p>Longitudinal hospital- and county-level data integrating service availability, demographic characteristics, demand, workforce, and healthcare market structure using CMS, AHRF, ACS, and natality sources.</p>
+</article>
+<article class="research-card">
+<h3>Geographic access and alternatives</h3>
+<p>Geospatial frameworks for examining provider availability, service redundancy, alternatives across administrative boundaries, and population exposure under changes in local provision.</p>
+</article>
+<article class="research-card">
+<h3>State regulation and capacity planning</h3>
+<p>Historical reconstruction of hospital service authorizations, regulatory capacity determinations, and state-level planning frameworks.</p>
+</article>
+<article class="research-card">
+<h3>Pharmaceutical market and regulatory data</h3>
+<p>Longitudinal integration of patent portfolios, regulatory protection, market structure, and generic competition.</p>
+</article>
+</div>
+<div class="methods-note">
+<h3>Quantitative approaches</h3>
+<p>Panel econometrics, industrial organization, longitudinal and geospatial analysis, measurement development, survival and competing-risks analysis, mediation analysis, and reproducible statistical software.</p>
+</div>
+</div>
+</section>
 <!-- PUBLICATIONS -->
 <section id="publications">
 <div class="section-inner">
@@ -770,11 +950,31 @@
 </section>
 <!-- SOFTWARE & SERVICE -->
 <section id="service"><div class="section-inner"><p class="section-label">Research Software &amp; Professional Service</p><h2 class="section-title">Statistical tools and peer review</h2><div class="research-grid"><div class="research-card"><h3>Research software</h3><p>Open tools for transparent quantitative analysis and reproducible research.</p><ul class="topic-list"><li><a href="https://ideas.repec.org/c/boc/bocode/s459890.html" rel="noopener noreferrer" target="_blank">itdidbounds</a> — timing uncertainty in interval-observed difference-in-differences</li><li><a href="https://ideas.repec.org/c/boc/bocode/s459894.html" rel="noopener noreferrer" target="_blank">fgcifplot</a> — Fine–Gray cumulative-incidence plots</li></ul></div><div class="research-card"><h3>Ad hoc journal reviewer</h3><p>2026 journal service</p><ul class="topic-list"><li>AJPM Focus</li><li>Archives of Gynecology and Obstetrics</li><li>Archives of Public Health</li><li>BMC Health Services Research</li><li>BMC Pregnancy and Childbirth</li><li>Journal of Visualized Experiments (JoVE)</li><li>Medical Devices: Evidence and Research</li><li>Pediatric Cardiology</li><li>Scientific Reports</li></ul></div></div></div></section>
+<!-- NEWS -->
+<section id="news">
+<div class="section-inner">
+<p class="section-label" style="color:var(--gold)">News &amp; Upcoming</p>
+<h2 class="section-title">Recent News &amp; Events</h2>
+<div class="news-card" style="margin-bottom:1.5rem"><div class="news-date">December 2026</div><div class="news-body"><span class="news-tag">In press</span><h3>First-author mediation analysis accepted</h3><p>Discharge barriers and insurance-based disparities in length of stay following critical congenital heart surgery: a mediation analysis. <em>Cardiology in the Young</em>.</p></div></div><div class="news-card" style="margin-bottom:1.5rem">
+<div class="news-date">August 28, 2026</div>
+<div class="news-body"><span class="news-tag">Published</span>
+<h3>Published in <em>Health Services Research</em></h3>
+<p><em>“Transition Dynamics of County Obstetric Service Absence: Population Exposure and Status Changes in the United States, 2015–2023”</em> is published in <em>Health Services Research</em>. <a href="https://doi.org/10.1111/1475-6773.70160" rel="noopener noreferrer" target="_blank">Read the article</a>.</p></div></div><div class="news-card" style="margin-bottom:1.5rem"><div class="news-date">July 29, 2026</div><div class="news-body"><span class="news-tag">Published</span><h3>Published in <em>The Milbank Quarterly</em></h3><p><a href="https://doi.org/10.1111/1468-0009.70114" rel="noopener noreferrer" target="_blank">Feasibility Versus Vulnerability in the Geographic Distribution of Obstetric Services</a>.</p></div></div><div class="news-card">
+<div class="news-date">July 20, 2026</div>
+<div class="news-body">
+<span class="news-tag">Invited Talk</span>
+<h3>10th Annual Boston University TPRI IP Day</h3>
+<p>Invited speaker in a two-paper session on Pharmaceutical IP, presenting work currently titled <em>“Regulatory Architecture and the Timing of Orange Book Patent Listings.”</em> The conference program lists the earlier title “Regulatory Design and Strategic Patenting Under the Hatch-Waxman Act.” Technology &amp; Policy Research Initiative, Boston University School of Law.</p>
+</div>
+</div>
+</div>
+</section>
 <!-- CONTACT -->
 <section id="contact">
 <div class="section-inner">
 <p class="section-label">Contact</p>
-<h2 class="section-title">Get in Touch</h2>
+<h2 class="section-title">Research Collaboration &amp; Contact</h2>
+<p class="collaboration-note">I welcome conversations and interdisciplinary research collaborations with researchers, clinicians, economists, and policymakers interested in maternal health systems, healthcare market organization, geographic access, regulatory design, and health services measurement.</p>
 <p>Ann &amp; Robert H. Lurie Children's Hospital of Chicago<br/>225 E. Chicago Avenue, Chicago, IL 60611</p>
 <a class="contact-email" href="mailto:claternser@luriechildrens.org">claternser@luriechildrens.org</a>
 <div class="profile-links">
